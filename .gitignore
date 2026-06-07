@@ -1,0 +1,8 @@
+# Ignorar arquivos de ambiente com credenciais
+.env
+*.json
+
+# Outras coisas a ignorar (depende do seu ambiente)
+__pycache__/
+*.pyc
+venv/
